@@ -1,7 +1,7 @@
 
  # Comparables Based Automated Valuation Models (AVMs)
 
-[terug](README.md)
+[terug](Home)
 
  ### Definitie
 
