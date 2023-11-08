@@ -1,7 +1,7 @@
 
 # Hedonische regressie
 
-[terug](README.md)
+[terug](home.md)
 
  ### Definitie
 
